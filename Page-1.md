@@ -27,6 +27,7 @@ This type of artificial intelligence acquires machines to make true decision cap
 This type of artificial intelligence is the most advanced type of AI. Machines can be aware of their own emotions and thus who surrounds them. They level consciousness and intelligence similar to human beings.
 
 [Home](https://github.com/Hereber18/Assignment-2-Wiki/wiki)
+
 [References & Resources](https://github.com/Hereber18/Assignment-2-Wiki/wiki/References-&-Resources)
 
 **_Jomar's Page_**
