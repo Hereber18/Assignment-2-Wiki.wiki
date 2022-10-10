@@ -1,5 +1,5 @@
 # References and Resources
-### Page 1 subject
+### Page 1 Artificial Intelligence
 * resource 1 link
 * resource 2 link
 
