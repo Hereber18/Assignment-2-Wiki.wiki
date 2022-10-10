@@ -1,7 +1,7 @@
 # References and Resources
 ### Page 1 Artificial Intelligence
-* resource 1 link
-* resource 2 link
+* [What is Artificial Intelligence](https://www.techtarget.com/searchenterpriseai/definition/AI-Artificial-Intelligence)
+* [Types of Artificial Intelligence](https://www.linkedin.com/pulse/understanding-4-types-artificial-intelligence-ai-bernard-marr/)
 
 ### Page 2 subject
 * resource 3 link
