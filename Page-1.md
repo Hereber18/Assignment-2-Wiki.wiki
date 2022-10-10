@@ -26,3 +26,4 @@ This type of artificial intelligence acquires machines to make true decision cap
 ### Self-aware AI
 This type of artificial intelligence is the most advanced type of AI. Machines can be aware of their own emotions and thus who surrounds them. They level consciousness and intelligence similar to human beings.
 
+References & Resources [https://github.com/Hereber18/Assignment-2-Wiki/wiki/References-&-Resources]
