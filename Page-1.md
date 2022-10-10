@@ -1,3 +1,3 @@
-# Artificial Intelligence
+# What is Artificial Intelligence?
 
 - jomar
