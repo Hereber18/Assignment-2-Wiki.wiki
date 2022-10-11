@@ -1,11 +1,11 @@
 # Disadvantages of Artificial Intelligence
 
 Although Artificial Intelligence is mainly used to significantly reduce errors and increase accuracy and precision, it also has some disadvantages. Some negative impacts of Artificial Intelligence on society include:
-•	Unemployment and loss of jobs
-•	Emotionless
-•	Biased and discriminatory algorithms 
-•	Lack of transparency
-•	Production of dangerous weapons
+	* Unemployment and loss of jobs
+	* Emotionless
+	* Biased and discriminatory algorithms 
+	* Lack of transparency
+	* Production of dangerous weapons
 
 ## Unemployment and loss of jobs
 Many jobs will be replaced by Artificial Intelligence technology. It is estimated that 75 million to 375 million workers will need to switch jobs or learn new skills by 2030. Even though it creates additional opportunities for people to work, it replaces humans to increase efficiency.
