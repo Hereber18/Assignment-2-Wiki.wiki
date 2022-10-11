@@ -21,3 +21,10 @@ There is not much oversight and transparency regarding the way algorithms work. 
 
 ## Production of dangerous weapons
 Artificial intelligence is now used to develop physically destructive weapons. Unfortunately, these weapons are not regulated.
+
+
+[Home](https://github.com/Hereber18/Assignment-2-Wiki/wiki)
+
+[References & Resources](https://github.com/Hereber18/Assignment-2-Wiki/wiki/References-&-Resources)
+
+**_Manuela's Page_**
