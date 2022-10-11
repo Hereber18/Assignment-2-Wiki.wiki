@@ -7,6 +7,6 @@
 * resource 3 link
 * resource 4 link
 
-### page 3 subject
-* resource 5 link
-* resource 6 link
+### page 3 Disadvantages of Artificial Intelligence
+* [The Cons of Artificial Intelligence](https://dataconomy.com/2022/08/the-cons-of-artificial-intelligence/)
+* [What are the advantages and disadvantages of AI?](https://www.tableau.com/data-insights/ai/advantages-disadvantages)
