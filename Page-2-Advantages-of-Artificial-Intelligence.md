@@ -25,3 +25,9 @@
 * In that intelligent robots are fed with information because of the velocity of the data creation. Such kind of information is forwarded to explore the space. Even though those are machines with metal bodies, they are the most resistant in nature; also, it has a great character that can help us to abide by the space and unfriendly atmosphere. Because of that, they used to create and acclimatize. It cannot be modified unknowingly or can’t get disfigured or breakdown in a hostile environment. In this scenario, we can’t neglect anything; by handling this, we need to address this issue with an efficient solution like Artificial Intelligence.
 
 
+[Home](https://github.com/Hereber18/Assignment-2-Wiki/wiki)
+
+[References & Resources](https://github.com/Hereber18/Assignment-2-Wiki/wiki/References-&-Resources)
+
+**_Manuela's Page_**
+
