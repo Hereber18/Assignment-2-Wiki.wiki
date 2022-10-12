@@ -1,7 +1,7 @@
 ### Welcome to the IT115-wiki-assignment!
 
 Below is a brief description of our subject
-- [Page 1 Artificial intelligence Presentation](https://github.com/Hereber18/Assignment-2-Wiki/wiki/Page-1)
+- [Page 1 Artificial intelligence Presentation](https://github.com/Hereber18/Assignment-2-Wiki/wiki/Page-1-Artificial-Intelligence)
 - [Page 2 Advantages of Artificial Intelligence](https://github.com/Hereber18/Assignment-2-Wiki/wiki/Page-2)
 - [Page 3 Disadvantages of Artificial Intelligence](https://github.com/Hereber18/Assignment-2-Wiki/wiki/Page-3)
 - [References & Resources](https://github.com/Hereber18/Assignment-2-Wiki/wiki/References-&-Resources)
